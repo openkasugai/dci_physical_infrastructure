@@ -2,7 +2,7 @@ physical-infrastructure-cdi:
   replicaCount: 1
   image:
     repository: localhost/dci_physical_infrastructure/cdi
-    tag: 1.0.0
+    tag: 1.1.0
     pullPolicy: IfNotPresent
   config:
     logLevel: "2"
@@ -27,7 +27,7 @@ physical-infrastructure-maas:
   replicaCount: 1
   image:
     repository: localhost/dci_physical_infrastructure/maas
-    tag: 1.0.0
+    tag: 1.1.0
     pullPolicy: IfNotPresent
   config:
     logLevel: "2"
@@ -56,7 +56,7 @@ physical-infrastructure-network:
   replicaCount: 1
   image:
     repository: localhost/dci_physical_infrastructure/network
-    tag: 1.0.0
+    tag: 1.1.0
     pullPolicy: IfNotPresent
   config:
     logLevel: "2"
@@ -86,7 +86,7 @@ physical-infrastructure-log:
   replicaCount: 1
   image:
     repository: localhost/dci_physical_infrastructure/log
-    tag: 1.0.0
+    tag: 1.1.0
     pullPolicy: IfNotPresent
   config:
     logging:
@@ -128,7 +128,7 @@ physical-infrastructure-exporter:
   replicaCount: 1
   image:
     repository: localhost/dci_physical_infrastructure/exporter
-    tag: 1.0.0
+    tag: 1.1.0
     pullPolicy: IfNotPresent
   config:
     metrics:

@@ -28,6 +28,7 @@
       snap:
         name: lxd
         classic: yes  # Required for LXD
+        channel: 5.21/stable  # Pin to LXD 5.21 LTS (maas.* keys removed in 6.x)
 
     - name: Create LXD preseed file
       template:
