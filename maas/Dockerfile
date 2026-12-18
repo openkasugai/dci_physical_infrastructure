@@ -1,4 +1,4 @@
-FROM docker.io/golang:1.26.2
+FROM docker.io/golang:1.26.10-trixie
 
 WORKDIR /usr/src/maas_module
 
